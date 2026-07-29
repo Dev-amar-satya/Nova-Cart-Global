@@ -1,0 +1,5 @@
+[
+  {"ticket_id": "TKT-001", "order_id": "ORD-99102", "customer_id": "C-441", "subject": "Damaged Item", "description": "My glass vase arrived in pieces. The box looked like it was crushed.", "location": "Berlin", "date": "2026-02-11", "priority": "High"},
+  {"ticket_id": "TKT-002", "order_id": "ORD-99106", "customer_id": "C-441", "subject": "Another Damaged Item", "description": "Replacement arrived, also damaged. This is the second X88 vase that is broken.", "location": "Berlin", "date": "2026-02-16", "priority": "Urgent"},
+  {"ticket_id": "TKT-003", "order_id": "ORD-99103", "customer_id": "C-552", "subject": "Where is my order?", "description": "Tracking says shipped but no update for 3 days.", "location": "London", "date": "2026-02-14", "priority": "Medium"}
+]

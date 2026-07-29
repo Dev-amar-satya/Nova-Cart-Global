@@ -1,0 +1,12 @@
+{
+  "report_id": "QR-2026-02",
+  "supplier": "AlphaLogistics",
+  "period": "February 2026",
+  "metrics": {
+    "packaging_failure_rate": "4.5%",
+    "affected_skus": ["X88", "X89"],
+    "locations": ["Berlin", "Munich"],
+    "root_cause": "Substandard adhesive used in Batch #99B of industrial tape."
+  },
+  "recommendation": "Invoke Section 7 of Contract AL-2025-001 for refund/replacement costs."
+}

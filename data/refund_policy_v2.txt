@@ -1,0 +1,8 @@
+# NovaCart Global - Standard Refund Policy
+Version: 2.0
+Effective Date: 2026-01-01
+Status: ACTIVE
+
+As of January 2026, NovaCart Global has extended its refund window. Customers are entitled to a full refund within 30 days of purchase for any reason. 
+Damaged items during transit are eligible for immediate replacement or 100% refund including shipping.
+Note: This policy supercedes Version 1.0.
