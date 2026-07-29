@@ -62,3 +62,4 @@ pytest tests/
 
 ## 📄 Design Decisions
 For a detailed look at the architectural choices, see [DESIGN_DECISIONS.md](./DESIGN_DECISIONS.md).
+# Nova-Cart-Global
